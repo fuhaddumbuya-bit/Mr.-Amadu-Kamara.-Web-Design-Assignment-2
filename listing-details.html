@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Room details | CampusNest</title>
+  <meta name="description" content="Photos, price, facilities, location and contact options for a student room in Freetown.">
+  <meta name="theme-color" content="#0A2540">
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to main content</a>
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="index.html"><img src="images/logo.svg" alt="" width="38" height="38"><span>CampusNest</span></a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav"><span class="bars" aria-hidden="true"></span><span>Menu</span></button>
+    <nav id="primary-nav" class="primary-nav" aria-label="Main">
+      <ul>
+          <li><a href="find-a-room.html" aria-current="page">Find a Room</a></li>
+          <li><a href="list-your-property.html">List Your Property</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="safety-tips.html">Safety Tips</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li class="nav-login"><a href="login.html">Login / Sign up</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+<main id="main">
+<section class="section" style="padding-top:1.5rem">
+  <div class="container">
+    <p class="breadcrumb breadcrumb--light"><a href="index.html">Home</a> / <a href="find-a-room.html">Find a Room</a> / <span id="crumb-title">Bright single room</span></p>
+    <p><a href="find-a-room.html">&larr; Back to results</a></p>
+    <div class="detail-grid">
+      <div>
+        <div class="gallery-main"><img id="gallery-main" src="images/room-1.svg" alt="Illustration of the room" width="600" height="400"></div>
+        <div class="thumbs" role="group" aria-label="Choose a photo">
+          <button type="button" aria-pressed="true" aria-label="Show photo 1"><img src="images/room-1.svg" alt="" width="600" height="400"></button>
+          <button type="button" aria-pressed="false" aria-label="Show photo 2"><img src="images/room-1-b.svg" alt="" width="600" height="400"></button>
+          <button type="button" aria-pressed="false" aria-label="Show photo 3"><img src="images/room-1-c.svg" alt="" width="600" height="400"></button>
+        </div>
+        <div class="panel" style="margin-top:1.25rem">
+          <span id="listing-badge" class="badge badge--ok">Verified</span>
+          <h1 id="listing-title" style="margin-top:.6rem;font-size:clamp(1.6rem,4vw,2.4rem)">Bright single room, Hill Station</h1>
+          <p class="price" style="font-size:1.6rem"><span id="listing-price">SLE 1,200</span> <span>per month</span></p>
+          <dl class="facts">
+            <div><dt>Room type</dt><dd id="listing-type">Single room</dd></div>
+            <div><dt>Distance to campus</dt><dd id="listing-km">0.6 km</dd></div>
+            <div><dt>Area</dt><dd id="listing-area">Hill Station</dd></div>
+          </dl>
+          <h2 style="font-size:1.2rem">Facilities</h2>
+          <ul id="listing-fac" class="chips" style="margin-bottom:1.25rem"><li class="chip">Water</li><li class="chip">Electricity</li><li class="chip">Security</li></ul>
+          <h2 style="font-size:1.2rem">About this room</h2>
+          <p id="listing-desc">A bright single room on the first floor of a quiet family compound. It has a window facing the street, a built-in wardrobe and a shared bathroom with one other tenant. A ten-minute walk to the main campus gate.</p>
+        </div>
+        <div class="panel map-frame">
+          <h2 style="font-size:1.2rem">Location</h2>
+          <img src="images/map.svg" alt="Simple map showing the room and the campus" width="600" height="340" loading="lazy">
+          <p style="margin:.6rem 0 0;color:var(--muted);font-size:.95rem">The map is an illustration. Ask the landlord for the exact address before you travel.</p>
+        </div>
+      </div>
+      <aside aria-label="Contact the landlord">
+        <div class="panel">
+          <h2 style="font-size:1.2rem">Contact the landlord</h2>
+          <div class="contact-actions">
+            <a class="btn btn--primary" href="tel:+23200000000">Call landlord</a>
+            <a class="btn btn--green" href="https://wa.me/23200000000" rel="noopener">WhatsApp</a>
+          </div>
+          <button id="save-btn" class="btn btn--outline btn--block" type="button" data-save="1" aria-pressed="false" style="margin-top:.6rem">Save</button>
+          <div class="landlord">
+            <div class="avatar" id="landlord-initial" aria-hidden="true">S</div>
+            <div><strong id="landlord-name">Mr. Sesay</strong><br><span style="color:var(--muted);font-size:.95rem">Landlord (sample contact)</span></div>
+          </div>
+        </div>
+        <div class="panel">
+          <h2 style="font-size:1.1rem">Stay safe</h2>
+          <p style="color:var(--muted)">Visit in daylight, bring a friend and never pay before you see the room.</p>
+          <a href="safety-tips.html">Read the safety tips</a><br>
+          <a href="safety-tips.html#report">Report this listing</a>
+        </div>
+      </aside>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h2>CampusNest</h2>
+        <p>A safer way for students in Freetown to find a room near campus, and for landlords to reach them.</p>
+      </div>
+      <nav aria-label="Quick links">
+        <h2>Quick links</h2>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="find-a-room.html">Find a Room</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="safety-tips.html">Safety Tips</a></li>
+        </ul>
+      </nav>
+      <div>
+        <h2>Contact details</h2>
+        <ul>
+          <li><a href="tel:+23200000000">+232 00 000 000</a></li>
+          <li><a href="mailto:hello@campusnest.example">hello@campusnest.example</a></li>
+          <li>Freetown, Sierra Leone</li>
+        </ul>
+      </div>
+      <nav aria-label="Social media and reports">
+        <h2>Follow and report</h2>
+        <ul>
+          <li><a href="https://www.facebook.com/" rel="noopener">Facebook</a></li>
+          <li><a href="https://wa.me/23200000000" rel="noopener">WhatsApp</a></li>
+          <li><a href="safety-tips.html#report">Report a listing</a></li>
+        </ul>
+      </nav>
+    </div>
+    <div class="footer-bottom">
+      <span>&copy; <span id="year">2026</span> CampusNest. A student web design project.</span>
+      <span>Listings and contact details are sample content.</span>
+    </div>
+  </div>
+</footer>
+<script src="js/listings.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

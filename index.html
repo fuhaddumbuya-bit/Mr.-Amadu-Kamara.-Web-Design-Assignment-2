@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CampusNest | Find a safe student room in Freetown</title>
+  <meta name="description" content="Search student rooms in Freetown by price, distance and facilities, then contact the landlord directly.">
+  <meta name="theme-color" content="#0A2540">
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to main content</a>
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="index.html"><img src="images/logo.svg" alt="" width="38" height="38"><span>CampusNest</span></a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav"><span class="bars" aria-hidden="true"></span><span>Menu</span></button>
+    <nav id="primary-nav" class="primary-nav" aria-label="Main">
+      <ul>
+          <li><a href="find-a-room.html">Find a Room</a></li>
+          <li><a href="list-your-property.html">List Your Property</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="safety-tips.html">Safety Tips</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li class="nav-login"><a href="login.html">Login / Sign up</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+<main id="main">
+<section class="hero" aria-labelledby="hero-title">
+  <div class="container hero-grid">
+    <div>
+      <h1 id="hero-title">Find a safe room near campus</h1>
+      <p class="lead">Search rooms in Freetown by price, distance and facilities. See real details, then call or message the landlord.</p>
+      <form class="search-card" action="find-a-room.html" method="get" aria-label="Search for a room">
+        <div class="search-grid">
+          <div class="field"><label for="s-area">Location</label>
+            <select id="s-area" name="area"><option value="">Any area</option><option>Brookfields</option><option>Congo Cross</option><option>Goderich</option><option>Hill Station</option><option>Kissy</option><option>Lumley</option><option>Murray Town</option><option>Tengbeh Town</option><option>Wilberforce</option></select></div>
+          <div class="field"><label for="s-price">Maximum price per month</label>
+            <select id="s-price" name="maxPrice"><option value="">Any price</option><option value="800">Up to SLE 800</option><option value="1200">Up to SLE 1,200</option><option value="2000">Up to SLE 2,000</option></select></div>
+          <div class="field"><label for="s-type">Room type</label>
+            <select id="s-type" name="type"><option value="">Any type</option><option value="single">Single room</option><option value="shared">Shared room</option><option value="self-contained">Self-contained</option></select></div>
+          <button class="btn btn--primary" type="submit">Search rooms</button>
+        </div>
+      </form>
+    </div>
+    <div class="hero-art"><img src="images/hero-freetown.svg" alt="Illustration of houses on a green hillside above the Atlantic coast of Freetown" width="900" height="560"></div>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="how-title">
+  <div class="container">
+    <h2 id="how-title">How it works</h2>
+    <ol class="steps">
+      <li><h3>Search</h3><p>Choose an area, a budget and a room type. Filters narrow the list as you go.</p></li>
+      <li><h3>Compare</h3><p>Each card shows the price, the distance to campus, the facilities and whether the room is verified.</p></li>
+      <li><h3>Contact</h3><p>Open a listing, check the photos and the map, then call or send a WhatsApp message in one tap.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="section section--white" aria-labelledby="featured-title">
+  <div class="container">
+    <div class="results-bar">
+      <h2 id="featured-title">Featured rooms</h2>
+      <a class="btn btn--outline btn--sm" href="find-a-room.html">See all rooms</a>
+    </div>
+    <div class="grid grid--listings">
+<article class="card" data-order="1" data-area="Hill Station" data-price="1200" data-km="0.6" data-type="single" data-fac="water electricity security" data-verified="true">
+  <a class="card-media" href="listing-details.html?id=1" tabindex="-1" aria-hidden="true"><img src="images/room-1.svg" alt="" width="600" height="400" loading="lazy"></a>
+  <div class="card-body">
+    <span class="badge badge--ok">Verified</span>
+    <h3><a href="listing-details.html?id=1">Bright single room, Hill Station</a></h3>
+    <p class="price">SLE 1,200 <span>per month</span></p>
+    <ul class="meta"><li>0.6 km to campus</li><li>Single room</li></ul>
+    <ul class="chips" aria-label="Facilities"><li class="chip">Water</li><li class="chip">Electricity</li><li class="chip">Security</li></ul>
+    <div class="card-actions">
+      <a class="btn btn--primary btn--sm" href="listing-details.html?id=1">View<span class="visually-hidden"> Bright single room, Hill Station</span></a>
+      <button class="btn btn--outline btn--sm" type="button" data-save="1" aria-pressed="false">Save</button>
+    </div>
+  </div>
+</article>
+<article class="card" data-order="2" data-area="Wilberforce" data-price="2200" data-km="1.2" data-type="self-contained" data-fac="water electricity security wifi" data-verified="true">
+  <a class="card-media" href="listing-details.html?id=2" tabindex="-1" aria-hidden="true"><img src="images/room-2.svg" alt="" width="600" height="400" loading="lazy"></a>
+  <div class="card-body">
+    <span class="badge badge--ok">Verified</span>
+    <h3><a href="listing-details.html?id=2">Self-contained studio, Wilberforce</a></h3>
+    <p class="price">SLE 2,200 <span>per month</span></p>
+    <ul class="meta"><li>1.2 km to campus</li><li>Self-contained</li></ul>
+    <ul class="chips" aria-label="Facilities"><li class="chip">Water</li><li class="chip">Electricity</li><li class="chip">Security</li><li class="chip">Wi-Fi</li></ul>
+    <div class="card-actions">
+      <a class="btn btn--primary btn--sm" href="listing-details.html?id=2">View<span class="visually-hidden"> Self-contained studio, Wilberforce</span></a>
+      <button class="btn btn--outline btn--sm" type="button" data-save="2" aria-pressed="false">Save</button>
+    </div>
+  </div>
+</article>
+<article class="card" data-order="4" data-area="Brookfields" data-price="1000" data-km="1.8" data-type="single" data-fac="water security" data-verified="true">
+  <a class="card-media" href="listing-details.html?id=4" tabindex="-1" aria-hidden="true"><img src="images/room-4.svg" alt="" width="600" height="400" loading="lazy"></a>
+  <div class="card-body">
+    <span class="badge badge--ok">Verified</span>
+    <h3><a href="listing-details.html?id=4">Quiet single room, Brookfields</a></h3>
+    <p class="price">SLE 1,000 <span>per month</span></p>
+    <ul class="meta"><li>1.8 km to campus</li><li>Single room</li></ul>
+    <ul class="chips" aria-label="Facilities"><li class="chip">Water</li><li class="chip">Security</li></ul>
+    <div class="card-actions">
+      <a class="btn btn--primary btn--sm" href="listing-details.html?id=4">View<span class="visually-hidden"> Quiet single room, Brookfields</span></a>
+      <button class="btn btn--outline btn--sm" type="button" data-save="4" aria-pressed="false">Save</button>
+    </div>
+  </div>
+</article>
+    </div>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="safety-banner">
+  <div class="container">
+    <div class="banner">
+      <div>
+        <h2 id="safety-banner">Spot a fake listing before it costs you</h2>
+        <p>Read our checklist for viewing a room, the questions to ask a landlord and the warning signs of a scam.</p>
+      </div>
+      <a class="btn btn--green" href="safety-tips.html">Read the safety tips</a>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h2>CampusNest</h2>
+        <p>A safer way for students in Freetown to find a room near campus, and for landlords to reach them.</p>
+      </div>
+      <nav aria-label="Quick links">
+        <h2>Quick links</h2>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="find-a-room.html">Find a Room</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="safety-tips.html">Safety Tips</a></li>
+        </ul>
+      </nav>
+      <div>
+        <h2>Contact details</h2>
+        <ul>
+          <li><a href="tel:+23200000000">+232 00 000 000</a></li>
+          <li><a href="mailto:hello@campusnest.example">hello@campusnest.example</a></li>
+          <li>Freetown, Sierra Leone</li>
+        </ul>
+      </div>
+      <nav aria-label="Social media and reports">
+        <h2>Follow and report</h2>
+        <ul>
+          <li><a href="https://www.facebook.com/" rel="noopener">Facebook</a></li>
+          <li><a href="https://wa.me/23200000000" rel="noopener">WhatsApp</a></li>
+          <li><a href="safety-tips.html#report">Report a listing</a></li>
+        </ul>
+      </nav>
+    </div>
+    <div class="footer-bottom">
+      <span>&copy; <span id="year">2026</span> CampusNest. A student web design project.</span>
+      <span>Listings and contact details are sample content.</span>
+    </div>
+  </div>
+</footer>
+<script src="js/main.js"></script>
+</body>
+</html>

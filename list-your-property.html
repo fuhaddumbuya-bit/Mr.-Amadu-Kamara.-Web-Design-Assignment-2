@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>List your property | CampusNest</title>
+  <meta name="description" content="Landlords and agents can add rooms for students in Freetown and get a Verified badge.">
+  <meta name="theme-color" content="#0A2540">
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to main content</a>
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="index.html"><img src="images/logo.svg" alt="" width="38" height="38"><span>CampusNest</span></a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav"><span class="bars" aria-hidden="true"></span><span>Menu</span></button>
+    <nav id="primary-nav" class="primary-nav" aria-label="Main">
+      <ul>
+          <li><a href="find-a-room.html">Find a Room</a></li>
+          <li><a href="list-your-property.html" aria-current="page">List Your Property</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="safety-tips.html">Safety Tips</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li class="nav-login"><a href="login.html">Login / Sign up</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+<main id="main">
+<section class="page-head">
+  <div class="container">
+    <p class="breadcrumb"><a href="index.html">Home</a> / List Your Property</p>
+    <h1>List your property</h1>
+    <p>Reach students who are actively looking for a room near campus.</p>
+  </div>
+</section>
+<section class="section" aria-labelledby="landlord-steps">
+  <div class="container">
+    <h2 id="landlord-steps">Three steps to a listing</h2>
+    <ol class="steps">
+      <li><h3>Tell us about the room</h3><p>Add the area, the price, the room type and the facilities.</p></li>
+      <li><h3>Add photos and contact details</h3><p>Clear photos and a working phone number help students trust you.</p></li>
+      <li><h3>Get verified</h3><p>We check your details and add a Verified badge to your listing.</p></li>
+    </ol>
+  </div>
+</section>
+<section class="section section--white" aria-labelledby="listing-form-title">
+  <div class="container" style="max-width:820px">
+    <h2 id="listing-form-title">Send your listing for review</h2>
+    <form data-demo>
+      <div class="form-grid form-grid--2">
+        <div class="field"><label for="l-name">Your name</label><input id="l-name" name="name" type="text" autocomplete="name" required></div>
+        <div class="field"><label for="l-phone">Phone number</label><input id="l-phone" name="phone" type="tel" autocomplete="tel" required></div>
+        <div class="field"><label for="l-email">Email address</label><input id="l-email" name="email" type="email" autocomplete="email" required></div>
+        <div class="field"><label for="l-area">Area</label><select id="l-area" name="area" required><option value="">Choose an area</option><option>Brookfields</option><option>Congo Cross</option><option>Goderich</option><option>Hill Station</option><option>Kissy</option><option>Lumley</option><option>Murray Town</option><option>Tengbeh Town</option><option>Wilberforce</option><option>Other</option></select></div>
+        <div class="field"><label for="l-type">Room type</label><select id="l-type" name="type" required><option value="">Choose a type</option><option>Single room</option><option>Shared room</option><option>Self-contained</option></select></div>
+        <div class="field"><label for="l-price">Price per month (SLE)</label><input id="l-price" name="price" type="number" min="1" inputmode="numeric" required></div>
+        <fieldset class="full"><legend>Facilities</legend>
+          <label class="check"><input type="checkbox" name="fac" value="water"> Water</label>
+          <label class="check"><input type="checkbox" name="fac" value="electricity"> Electricity</label>
+          <label class="check"><input type="checkbox" name="fac" value="security"> Security</label>
+          <label class="check"><input type="checkbox" name="fac" value="wifi"> Wi-Fi</label></fieldset>
+        <div class="field full"><label for="l-desc">Describe the room</label><textarea id="l-desc" name="description" required></textarea></div>
+        <div class="field full"><label for="l-photos">Photos of the room</label><input id="l-photos" name="photos" type="file" accept="image/*" multiple></div>
+        <label class="check full"><input type="checkbox" required> I confirm that I own or manage this property.</label>
+      </div>
+      <p class="form-status" role="status" tabindex="-1" hidden>Thank you. This is a demonstration form, so nothing was sent.</p>
+      <button class="btn btn--primary" type="submit" style="margin-top:1rem">Send listing for review</button>
+    </form>
+  </div>
+</section>
+</main>
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h2>CampusNest</h2>
+        <p>A safer way for students in Freetown to find a room near campus, and for landlords to reach them.</p>
+      </div>
+      <nav aria-label="Quick links">
+        <h2>Quick links</h2>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="find-a-room.html">Find a Room</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="safety-tips.html">Safety Tips</a></li>
+        </ul>
+      </nav>
+      <div>
+        <h2>Contact details</h2>
+        <ul>
+          <li><a href="tel:+23200000000">+232 00 000 000</a></li>
+          <li><a href="mailto:hello@campusnest.example">hello@campusnest.example</a></li>
+          <li>Freetown, Sierra Leone</li>
+        </ul>
+      </div>
+      <nav aria-label="Social media and reports">
+        <h2>Follow and report</h2>
+        <ul>
+          <li><a href="https://www.facebook.com/" rel="noopener">Facebook</a></li>
+          <li><a href="https://wa.me/23200000000" rel="noopener">WhatsApp</a></li>
+          <li><a href="safety-tips.html#report">Report a listing</a></li>
+        </ul>
+      </nav>
+    </div>
+    <div class="footer-bottom">
+      <span>&copy; <span id="year">2026</span> CampusNest. A student web design project.</span>
+      <span>Listings and contact details are sample content.</span>
+    </div>
+  </div>
+</footer>
+<script src="js/main.js"></script>
+</body>
+</html>

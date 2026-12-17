@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Login or sign up | CampusNest</title>
+  <meta name="description" content="Login or sign up as a student or a landlord on CampusNest.">
+  <meta name="theme-color" content="#0A2540">
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to main content</a>
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="index.html"><img src="images/logo.svg" alt="" width="38" height="38"><span>CampusNest</span></a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav"><span class="bars" aria-hidden="true"></span><span>Menu</span></button>
+    <nav id="primary-nav" class="primary-nav" aria-label="Main">
+      <ul>
+          <li><a href="find-a-room.html">Find a Room</a></li>
+          <li><a href="list-your-property.html">List Your Property</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="safety-tips.html">Safety Tips</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li class="nav-login"><a href="login.html" aria-current="page">Login / Sign up</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+<main id="main">
+<section class="page-head">
+  <div class="container">
+    <p class="breadcrumb"><a href="index.html">Home</a> / Login</p>
+    <h1>Login or sign up</h1>
+    <p>Students save rooms. Landlords manage their listings.</p>
+  </div>
+</section>
+<section class="section">
+  <div class="container" style="max-width:520px">
+    <div class="panel">
+      <form data-demo>
+        <fieldset>
+          <legend class="visually-hidden">I am a</legend>
+          <div class="tabs">
+            <input type="radio" id="role-student" name="role" value="student" checked><label for="role-student">Student</label>
+            <input type="radio" id="role-landlord" name="role" value="landlord"><label for="role-landlord">Landlord</label>
+          </div>
+        </fieldset>
+        <div class="form-grid">
+          <div class="field"><label for="u-email">Email address</label><input id="u-email" name="email" type="email" autocomplete="email" required></div>
+          <div class="field"><label for="u-pass">Password</label><input id="u-pass" name="password" type="password" autocomplete="current-password" minlength="8" required></div>
+        </div>
+        <p class="form-status" role="status" tabindex="-1" hidden>Thank you. This is a demonstration form, so no account was created.</p>
+        <button class="btn btn--primary btn--block" type="submit" style="margin-top:1rem">Login</button>
+        <p style="margin:1rem 0 0">New here? Choose your role above, then use <strong>Login</strong> to create a demo account.</p>
+      </form>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h2>CampusNest</h2>
+        <p>A safer way for students in Freetown to find a room near campus, and for landlords to reach them.</p>
+      </div>
+      <nav aria-label="Quick links">
+        <h2>Quick links</h2>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="find-a-room.html">Find a Room</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="safety-tips.html">Safety Tips</a></li>
+        </ul>
+      </nav>
+      <div>
+        <h2>Contact details</h2>
+        <ul>
+          <li><a href="tel:+23200000000">+232 00 000 000</a></li>
+          <li><a href="mailto:hello@campusnest.example">hello@campusnest.example</a></li>
+          <li>Freetown, Sierra Leone</li>
+        </ul>
+      </div>
+      <nav aria-label="Social media and reports">
+        <h2>Follow and report</h2>
+        <ul>
+          <li><a href="https://www.facebook.com/" rel="noopener">Facebook</a></li>
+          <li><a href="https://wa.me/23200000000" rel="noopener">WhatsApp</a></li>
+          <li><a href="safety-tips.html#report">Report a listing</a></li>
+        </ul>
+      </nav>
+    </div>
+    <div class="footer-bottom">
+      <span>&copy; <span id="year">2026</span> CampusNest. A student web design project.</span>
+      <span>Listings and contact details are sample content.</span>
+    </div>
+  </div>
+</footer>
+<script src="js/main.js"></script>
+</body>
+</html>

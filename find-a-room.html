@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Find a room | CampusNest</title>
+  <meta name="description" content="Browse student rooms in Freetown and filter by price, room type, distance to campus and facilities.">
+  <meta name="theme-color" content="#0A2540">
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to main content</a>
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="index.html"><img src="images/logo.svg" alt="" width="38" height="38"><span>CampusNest</span></a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav"><span class="bars" aria-hidden="true"></span><span>Menu</span></button>
+    <nav id="primary-nav" class="primary-nav" aria-label="Main">
+      <ul>
+          <li><a href="find-a-room.html" aria-current="page">Find a Room</a></li>
+          <li><a href="list-your-property.html">List Your Property</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="safety-tips.html">Safety Tips</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li class="nav-login"><a href="login.html">Login / Sign up</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+<main id="main">
+<section class="page-head">
+  <div class="container">
+    <p class="breadcrumb"><a href="index.html">Home</a> / Find a Room</p>
+    <h1>Find a room</h1>
+    <p>Filter by price, room type, distance and facilities.</p>
+  </div>
+</section>
+<section class="section">
+  <div class="container">
+    <p class="note">These are sample listings made for the design project. Prices are in new leones (SLE) per month.</p>
+    <div class="results-layout" style="margin-top:1.25rem">
+      <details class="filters">
+        <summary>Filters</summary>
+        <form id="filter-form" aria-label="Filter rooms">
+          <div class="field"><label for="f-area">Area</label>
+            <select id="f-area" name="area"><option value="">Any area</option><option>Brookfields</option><option>Congo Cross</option><option>Goderich</option><option>Hill Station</option><option>Kissy</option><option>Lumley</option><option>Murray Town</option><option>Tengbeh Town</option><option>Wilberforce</option></select></div>
+          <div class="field"><label for="f-price">Maximum price per month</label>
+            <select id="f-price" name="maxPrice"><option value="">Any price</option><option value="800">Up to SLE 800</option><option value="1200">Up to SLE 1,200</option><option value="2000">Up to SLE 2,000</option></select></div>
+          <div class="field"><label for="f-km">Distance to campus</label>
+            <select id="f-km" name="maxKm"><option value="">Any distance</option><option value="1">Within 1 km</option><option value="3">Within 3 km</option><option value="5">Within 5 km</option></select></div>
+          <fieldset><legend>Room type</legend>
+            <label class="check"><input type="checkbox" name="type" value="single"> Single room</label>
+            <label class="check"><input type="checkbox" name="type" value="shared"> Shared room</label>
+            <label class="check"><input type="checkbox" name="type" value="self-contained"> Self-contained</label></fieldset>
+          <fieldset><legend>Facilities</legend>
+            <label class="check"><input type="checkbox" name="fac" value="water"> Water</label>
+            <label class="check"><input type="checkbox" name="fac" value="electricity"> Electricity</label>
+            <label class="check"><input type="checkbox" name="fac" value="security"> Security</label>
+            <label class="check"><input type="checkbox" name="fac" value="wifi"> Wi-Fi</label></fieldset>
+          <label class="check" style="margin-top:1rem"><input type="checkbox" name="verified" value="true"> Verified listings only</label>
+          <div style="display:grid;gap:.6rem;margin-top:1rem">
+            <button class="btn btn--primary" type="submit">Apply filters</button>
+            <button class="btn btn--outline" type="reset">Clear filters</button>
+          </div>
+        </form>
+      </details>
+      <div>
+        <div class="results-bar">
+          <p id="result-count" role="status" aria-live="polite" style="margin:0;font-weight:700">9 rooms found</p>
+          <div class="field"><label for="sort">Sort by</label>
+            <select id="sort"><option value="default">Featured</option><option value="price-asc">Price: low to high</option><option value="price-desc">Price: high to low</option><option value="distance">Distance to campus</option></select></div>
+        </div>
+        <div id="listing-grid" class="grid grid--listings is-results">
+<article class="card" data-order="1" data-area="Hill Station" data-price="1200" data-km="0.6" data-type="single" data-fac="water electricity security" data-verified="true">
+  <a class="card-media" href="listing-details.html?id=1" tabindex="-1" aria-hidden="true"><img src="images/room-1.svg" alt="" width="600" height="400" loading="lazy"></a>
+  <div class="card-body">
+    <span class="badge badge--ok">Verified</span>
+    <h3><a href="listing-details.html?id=1">Bright single room, Hill Station</a></h3>
+    <p class="price">SLE 1,200 <span>per month</span></p>
+    <ul class="meta"><li>0.6 km to campus</li><li>Single room</li></ul>
+    <ul class="chips" aria-label="Facilities"><li class="chip">Water</li><li class="chip">Electricity</li><li class="chip">Security</li></ul>
+    <div class="card-actions">
+      <a class="btn btn--primary btn--sm" href="listing-details.html?id=1">View<span class="visually-hidden"> Bright single room, Hill Station</span></a>
+      <button class="btn btn--outline btn--sm" type="button" data-save="1" aria-pressed="false">Save</button>
+    </div>
+  </div>
+</article>
+<article class="card" data-order="2" data-area="Wilberforce" data-price="2200" data-km="1.2" data-type="self-contained" data-fac="water electricity security wifi" data-verified="true">
+  <a class="card-media" href="listing-details.html?id=2" tabindex="-1" aria-hidden="true"><img src="images/room-2.svg" alt="" width="600" height="400" loading="lazy"></a>
+  <div class="card-body">
+    <span class="badge badge--ok">Verified</span>
+    <h3><a href="listing-details.html?id=2">Self-contained studio, Wilberforce</a></h3>
+    <p class="price">SLE 2,200 <span>per month</span></p>
+    <ul class="meta"><li>1.2 km to campus</li><li>Self-contained</li></ul>
+    <ul class="chips" aria-label="Facilities"><li class="chip">Water</li><li class="chip">Electricity</li><li class="chip">Security</li><li class="chip">Wi-Fi</li></ul>
+    <div class="card-actions">
+      <a class="btn btn--primary btn--sm" href="listing-details.html?id=2">View<span class="visually-hidden"> Self-contained studio, Wilberforce</span></a>
+      <button class="btn btn--outline btn--sm" type="button" data-save="2" aria-pressed="false">Save</button>
+    </div>
+  </div>
+</article>
+<article class="card" data-order="3" data-area="Congo Cross" data-price="700" data-km="2.4" data-type="shared" data-fac="water electricity" data-verified="false">
+  <a class="card-media" href="listing-details.html?id=3" tabindex="-1" aria-hidden="true"><img src="images/room-3.svg" alt="" width="600" height="400" loading="lazy"></a>
+  <div class="card-body">
+    <span class="badge badge--pending">Verification in progress</span>
+    <h3><a href="listing-details.html?id=3">Shared room for two, Congo Cross</a></h3>
+    <p class="price">SLE 700 <span>per month</span></p>
+    <ul class="meta"><li>2.4 km to campus</li><li>Shared room</li></ul>
+    <ul class="chips" aria-label="Facilities"><li class="chip">Water</li><li class="chip">Electricity</li></ul>
+    <div class="card-actions">
+      <a class="btn btn--primary btn--sm" href="listing-details.html?id=3">View<span class="visually-hidden"> Shared room for two, Congo Cross</span></a>
+      <button class="btn btn--outline btn--sm" type="button" data-save="3" aria-pressed="false">Save</button>
+    </div>
+  </div>
+</article>
+<article class="card" data-order="4" data-area="Brookfields" data-price="1000" data-km="1.8" data-type="single" data-fac="water security" data-verified="true">
+  <a class="card-media" href="listing-details.html?id=4" tabindex="-1" aria-hidden="true"><img src="images/room-4.svg" alt="" width="600" height="400" loading="lazy"></a>
+  <div class="card-body">
+    <span class="badge badge--ok">Verified</span>
+    <h3><a href="listing-details.html?id=4">Quiet single room, Brookfields</a></h3>
+    <p class="price">SLE 1,000 <span>per month</span></p>
+    <ul class="meta"><li>1.8 km to campus</li><li>Single room</li></ul>
+    <ul class="chips" aria-label="Facilities"><li class="chip">Water</li><li class="chip">Security</li></ul>
+    <div class="card-actions">
+      <a class="btn btn--primary btn--sm" href="listing-details.html?id=4">View<span class="visually-hidden"> Quiet single room, Brookfields</span></a>
+      <button class="btn btn--outline btn--sm" type="button" data-save="4" aria-pressed="false">Save</button>
+    </div>
+  </div>
+</article>
+<article class="card" data-order="5" data-area="Lumley" data-price="1800" data-km="3.5" data-type="single" data-fac="water electricity wifi security" data-verified="true">
+  <a class="card-media" href="listing-details.html?id=5" tabindex="-1" aria-hidden="true"><img src="images/room-5.svg" alt="" width="600" height="400" loading="lazy"></a>
+  <div class="card-body">
+    <span class="badge badge--ok">Verified</span>
+    <h3><a href="listing-details.html?id=5">Furnished room with Wi-Fi, Lumley</a></h3>
+    <p class="price">SLE 1,800 <span>per month</span></p>
+    <ul class="meta"><li>3.5 km to campus</li><li>Single room</li></ul>
+    <ul class="chips" aria-label="Facilities"><li class="chip">Water</li><li class="chip">Electricity</li><li class="chip">Wi-Fi</li><li class="chip">Security</li></ul>
+    <div class="card-actions">
+      <a class="btn btn--primary btn--sm" href="listing-details.html?id=5">View<span class="visually-hidden"> Furnished room with Wi-Fi, Lumley</span></a>
+      <button class="btn btn--outline btn--sm" type="button" data-save="5" aria-pressed="false">Save</button>
+    </div>
+  </div>
+</article>
+<article class="card" data-order="6" data-area="Kissy" data-price="550" data-km="5.0" data-type="shared" data-fac="water" data-verified="false">
+  <a class="card-media" href="listing-details.html?id=6" tabindex="-1" aria-hidden="true"><img src="images/room-6.svg" alt="" width="600" height="400" loading="lazy"></a>
+  <div class="card-body">
+    <span class="badge badge--pending">Verification in progress</span>
+    <h3><a href="listing-details.html?id=6">Budget shared room, Kissy</a></h3>
+    <p class="price">SLE 550 <span>per month</span></p>
+    <ul class="meta"><li>5.0 km to campus</li><li>Shared room</li></ul>
+    <ul class="chips" aria-label="Facilities"><li class="chip">Water</li></ul>
+    <div class="card-actions">
+      <a class="btn btn--primary btn--sm" href="listing-details.html?id=6">View<span class="visually-hidden"> Budget shared room, Kissy</span></a>
+      <button class="btn btn--outline btn--sm" type="button" data-save="6" aria-pressed="false">Save</button>
+    </div>
+  </div>
+</article>
+<article class="card" data-order="7" data-area="Murray Town" data-price="1900" data-km="2.9" data-type="self-contained" data-fac="water electricity security" data-verified="true">
+  <a class="card-media" href="listing-details.html?id=7" tabindex="-1" aria-hidden="true"><img src="images/room-7.svg" alt="" width="600" height="400" loading="lazy"></a>
+  <div class="card-body">
+    <span class="badge badge--ok">Verified</span>
+    <h3><a href="listing-details.html?id=7">Self-contained room, Murray Town</a></h3>
+    <p class="price">SLE 1,900 <span>per month</span></p>
+    <ul class="meta"><li>2.9 km to campus</li><li>Self-contained</li></ul>
+    <ul class="chips" aria-label="Facilities"><li class="chip">Water</li><li class="chip">Electricity</li><li class="chip">Security</li></ul>
+    <div class="card-actions">
+      <a class="btn btn--primary btn--sm" href="listing-details.html?id=7">View<span class="visually-hidden"> Self-contained room, Murray Town</span></a>
+      <button class="btn btn--outline btn--sm" type="button" data-save="7" aria-pressed="false">Save</button>
+    </div>
+  </div>
+</article>
+<article class="card" data-order="8" data-area="Tengbeh Town" data-price="900" data-km="2.1" data-type="single" data-fac="water electricity" data-verified="true">
+  <a class="card-media" href="listing-details.html?id=8" tabindex="-1" aria-hidden="true"><img src="images/room-8.svg" alt="" width="600" height="400" loading="lazy"></a>
+  <div class="card-body">
+    <span class="badge badge--ok">Verified</span>
+    <h3><a href="listing-details.html?id=8">Ground-floor single room, Tengbeh Town</a></h3>
+    <p class="price">SLE 900 <span>per month</span></p>
+    <ul class="meta"><li>2.1 km to campus</li><li>Single room</li></ul>
+    <ul class="chips" aria-label="Facilities"><li class="chip">Water</li><li class="chip">Electricity</li></ul>
+    <div class="card-actions">
+      <a class="btn btn--primary btn--sm" href="listing-details.html?id=8">View<span class="visually-hidden"> Ground-floor single room, Tengbeh Town</span></a>
+      <button class="btn btn--outline btn--sm" type="button" data-save="8" aria-pressed="false">Save</button>
+    </div>
+  </div>
+</article>
+<article class="card" data-order="9" data-area="Goderich" data-price="800" data-km="6.2" data-type="shared" data-fac="water electricity wifi" data-verified="false">
+  <a class="card-media" href="listing-details.html?id=9" tabindex="-1" aria-hidden="true"><img src="images/room-9.svg" alt="" width="600" height="400" loading="lazy"></a>
+  <div class="card-body">
+    <span class="badge badge--pending">Verification in progress</span>
+    <h3><a href="listing-details.html?id=9">Room in a shared flat, Goderich</a></h3>
+    <p class="price">SLE 800 <span>per month</span></p>
+    <ul class="meta"><li>6.2 km to campus</li><li>Shared room</li></ul>
+    <ul class="chips" aria-label="Facilities"><li class="chip">Water</li><li class="chip">Electricity</li><li class="chip">Wi-Fi</li></ul>
+    <div class="card-actions">
+      <a class="btn btn--primary btn--sm" href="listing-details.html?id=9">View<span class="visually-hidden"> Room in a shared flat, Goderich</span></a>
+      <button class="btn btn--outline btn--sm" type="button" data-save="9" aria-pressed="false">Save</button>
+    </div>
+  </div>
+</article>
+        </div>
+        <div id="empty-state" class="empty" hidden>
+          <h2>No rooms match these filters</h2>
+          <p>Try a higher budget, a longer distance or fewer facilities.</p>
+        </div>
+        <nav class="pagination" aria-label="Pagination"><a href="find-a-room.html" aria-current="page">1</a></nav>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h2>CampusNest</h2>
+        <p>A safer way for students in Freetown to find a room near campus, and for landlords to reach them.</p>
+      </div>
+      <nav aria-label="Quick links">
+        <h2>Quick links</h2>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="find-a-room.html">Find a Room</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="safety-tips.html">Safety Tips</a></li>
+        </ul>
+      </nav>
+      <div>
+        <h2>Contact details</h2>
+        <ul>
+          <li><a href="tel:+23200000000">+232 00 000 000</a></li>
+          <li><a href="mailto:hello@campusnest.example">hello@campusnest.example</a></li>
+          <li>Freetown, Sierra Leone</li>
+        </ul>
+      </div>
+      <nav aria-label="Social media and reports">
+        <h2>Follow and report</h2>
+        <ul>
+          <li><a href="https://www.facebook.com/" rel="noopener">Facebook</a></li>
+          <li><a href="https://wa.me/23200000000" rel="noopener">WhatsApp</a></li>
+          <li><a href="safety-tips.html#report">Report a listing</a></li>
+        </ul>
+      </nav>
+    </div>
+    <div class="footer-bottom">
+      <span>&copy; <span id="year">2026</span> CampusNest. A student web design project.</span>
+      <span>Listings and contact details are sample content.</span>
+    </div>
+  </div>
+</footer>
+<script src="js/main.js"></script>
+</body>
+</html>
